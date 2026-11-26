@@ -2,7 +2,7 @@
 ![visitor badge](https://visitor-badge.glitch.me/badge?page_id=h3cksamrat.h3cksamrat&left_color=grey&right_color=red)
 
 - 🌱 I’m currently involved in **Engineering** my thoughts
-- 📫 How to reach me **[h3cksamrat@proton.me](mailto:h3cksamrat@proton.me)**
+- 📫 How to reach me **[samrat@samratnp.com](mailto:samrat@samratnp.com)**
 
 <br>
 
